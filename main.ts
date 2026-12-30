@@ -1,0 +1,1 @@
+s=require('fs').readFileSync(0)+'';s&&console.log('%s',s.replace(/[a-z]/gi,c=>c<'a'?c.toLowerCase():c.toUpperCase()).replace(/\n+$/,''))
